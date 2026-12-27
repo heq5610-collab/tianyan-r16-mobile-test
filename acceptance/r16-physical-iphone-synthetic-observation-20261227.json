@@ -1,0 +1,51 @@
+{
+  "version": "V0.3-R16 physical iPhone synthetic offline OCR acceptance",
+  "date": "2026-12-27",
+  "status": "PHYSICAL_IPHONE_SAFARI_OFFLINE_OCR_OBSERVED; FIELD_RECOGNITION_PARTIAL_PASS",
+  "prior_https_seal_commit": "c12579d0a4ff573d614de652d34bb0e9ade39b85",
+  "source_zip_sha256": "2d863fb31fd721140b25202ec875e1b4c4802391e84a1800f276d9b26b5a98d2",
+  "site": "https://heq5610-collab.github.io/tianyan-r16-mobile-test/",
+  "evidence_method": "User-provided device screenshots visually reviewed; only this textual result persisted publicly, not original screenshots or personal information.",
+  "initialization_observed": {
+    "safari_device_page_visible": true,
+    "offline_components_reported": 25,
+    "local_recognition_enabled": true
+  },
+  "offline_result_observed": {
+    "airplane_icon_visible": true,
+    "wifi_or_cellular_icon_visible": false,
+    "local_ocr_completion_text": "本地OCR已完成；仅待核实字段计数，未独立验真。",
+    "summary": "R16 / UNKNOWN REVIEW",
+    "merchant_candidates": 1,
+    "contract_candidates": 1,
+    "channel_candidates": 0,
+    "private_other_flags": 1,
+    "no_payment_clearance": true,
+    "reconstruction_summary_counts_match": true,
+    "sha256_displayed_but_truncated": true
+  },
+  "synthetic_expected": {
+    "merchant_candidates": 1,
+    "contract_candidates": 1,
+    "channel_candidates": 1,
+    "private_other_flags": 1,
+    "scope": "Expected from synthetic card shown to user; original selected screenshot bytes and cropping not independently available."
+  },
+  "comparison": {
+    "merchant": "MATCH",
+    "contract": "MATCH",
+    "payment_channel": "MISSED_EXPECTED_CANDIDATE",
+    "private_other": "COUNT_MATCH_ONLY",
+    "unknown_review": "CORRECT_FAIL_CLOSED",
+    "synthetic_fields_count_match": "3/4",
+    "cannot_infer_exact_recognized_raw_values": true
+  },
+  "limits": [
+    "The device screenshot demonstrates observed offline-setting state and completed OCR, not independent packet capture or instrumented network isolation.",
+    "Whether an offline page refresh occurred, standalone Home Screen/PWA installation, cold launch after full process quit, cache persistence across eviction, exact selected-image SHA-256 independent match and real checkout evidence remain unverified.",
+    "Payment channel missing: cause (OCR transcription, screenshot cropping, line extraction or exact regex) is unknown. No broad recognition accuracy or privacy completeness claim from one synthetic screenshot.",
+    "The original input and screenshot were not uploaded to GitHub; no real transaction evidence processed or published.",
+    "No newly triggered calculation, deployment, paid service or mother/old repository configuration change."
+  ],
+  "next": "Freeze R16, study payment-channel miss in independent candidate using lawful synthetic inputs, never relax UNKNOWN/REVIEW or payment clearance; optionally perform standalone PWA cold start separately when user wishes."
+}
